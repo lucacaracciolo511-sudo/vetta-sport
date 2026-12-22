@@ -1,0 +1,6 @@
+{
+  "name": "Vetta Sport",
+  "description": "Store online italiano di attrezzatura sportiva e abbigliamento tecnico per corsa, ciclismo, allenamento e outdoor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
